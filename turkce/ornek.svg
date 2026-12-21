@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="202" viewBox="0 0 1040 202" role="img">
+<title>%I0.0 ve ters %I0.1 seri bağlı, çıkış %M0</title>
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#324457"/></pattern></defs>
+<rect width="1040" height="202" rx="14" fill="#0c1826"/>
+<rect x="504" y="12" width="520" height="178" fill="url(#grid)"/>
+<rect x="33" y="39" width="7" height="17" rx="2" fill="#65edbe"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="53" y="54" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#65edbe" font-weight="700">MODICON M221</text>
+<text x="32" y="109" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="31" fill="#f8fbff" font-weight="700">İki kontak, bir iç bit</text>
+<text x="34" y="156" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#a8bbce" font-weight="500">Machine Expert – Basic   /   .smbp</text>
+<path d="M554 60V160 M983 60V160 M554 111H621 M637 111H740 M756 111H882 M922 111H983 M621 89V133 M637 89V133 M740 89V133 M756 89V133 M733 135L763 87 M890 89Q866 111 890 133 M914 89Q938 111 914 133" fill="none" stroke="#65edbe" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="629" y="68" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="21" fill="#e7eef9" font-weight="500">%I0.0</text>
+<text x="748" y="68" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="21" fill="#e7eef9" font-weight="500">%I0.1</text>
+<text x="902" y="68" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="21" fill="#e7eef9" font-weight="500">%M0</text>
+</g>
+</svg>

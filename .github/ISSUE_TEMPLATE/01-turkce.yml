@@ -1,0 +1,27 @@
+name: Türkçe hata bildirimi
+description: Kurulum veya proje üretimindeki sorunu yeniden oluşturmamıza yardım edin.
+title: "[TR] "
+body:
+  - type: markdown
+    attributes:
+      value: "Burası herkese açıktır. Müşteri dosyası, kişisel bilgi, IP adresi, erişim anahtarı veya güvenlik açığı paylaşmayın. Örnekleri kurgusal verilerle hazırlayın."
+  - type: input
+    id: ortam
+    attributes:
+      label: Yazılım sürümü, Windows sürümü ve kullandığınız yapay zekâ istemcisi
+    validations:
+      required: true
+  - type: textarea
+    id: adim
+    attributes:
+      label: Hangi adımda takıldınız?
+      description: Kurulum adımını, MCP araç adını ve beklediğiniz sonucu belirtin.
+    validations:
+      required: true
+  - type: textarea
+    id: sonuc
+    attributes:
+      label: Gerçekte ne oldu?
+      description: Varsa kişisel bilgileri temizlenmiş hata metnini ekleyin.
+    validations:
+      required: true

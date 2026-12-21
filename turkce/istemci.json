@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "schneider-m221": {
+      "command": "py.exe",
+      "args": [
+        "-3",
+        "-m",
+        "schneider_mcp"
+      ],
+      "env": {
+        "PYTHONPATH": "C:\\MCP\\Schneider-M221-MCP\\backends\\schneider"
+      }
+    }
+  }
+}
